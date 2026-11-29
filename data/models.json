@@ -11575,7 +11575,7 @@
     "name": "NVIDIA: Nemotron 3 Ultra",
     "modelId": "nvidia/nemotron-3-ultra-550b-a55b",
     "contextWindow": 262144,
-    "maxOutputTokens": 16384,
+    "maxOutputTokens": 235929,
     "modalities": [
       "text",
       "code"
@@ -14910,7 +14910,7 @@
     "name": "OpenAI: gpt-oss-20b",
     "modelId": "openai/gpt-oss-20b",
     "contextWindow": 131072,
-    "maxOutputTokens": 117964,
+    "maxOutputTokens": 65536,
     "modalities": [
       "text",
       "code"
@@ -24736,5 +24736,24 @@
     "score": 100,
     "releasedAt": "2026-11-27",
     "lastVerifiedAt": "2026-11-27T16:09:09.420Z"
+  },
+  {
+    "id": "huggingface/peasantsmith/GLM-5.3-Flash-Maya-GGUF",
+    "providerId": "huggingface",
+    "name": "peasantsmith/GLM-5.3-Flash-Maya-GGUF",
+    "modelId": "peasantsmith/GLM-5.3-Flash-Maya-GGUF",
+    "contextWindow": 32768,
+    "maxOutputTokens": 4096,
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 91,
+    "releasedAt": "2026-11-29",
+    "lastVerifiedAt": "2026-11-29T15:03:35.147Z"
   }
 ]
