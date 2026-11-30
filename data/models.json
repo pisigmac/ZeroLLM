@@ -19525,7 +19525,7 @@
     "name": "Z.ai: GLM Latest",
     "modelId": "~z-ai/glm-latest",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 131072,
     "modalities": [
       "text",
       "code"
@@ -19941,7 +19941,7 @@
     "name": "Z.ai: GLM 5.3 Flash",
     "modelId": "z-ai/glm-5.3-flash",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943717,
+    "maxOutputTokens": 131072,
     "modalities": [
       "text",
       "code",
@@ -22441,8 +22441,8 @@
     "providerId": "openrouter",
     "name": "StepFun: Step 5 Preview",
     "modelId": "stepfun/step-5-preview",
-    "contextWindow": 1000000,
-    "maxOutputTokens": 64000,
+    "contextWindow": 262144,
+    "maxOutputTokens": 32768,
     "modalities": [
       "text",
       "code",
@@ -22452,7 +22452,7 @@
     "verified": true,
     "freeTier": true,
     "noCreditCard": true,
-    "score": 100,
+    "score": 99,
     "releasedAt": "2026-10-08",
     "lastVerifiedAt": "2026-10-08T12:49:29.322Z"
   },
@@ -24755,5 +24755,65 @@
     "score": 91,
     "releasedAt": "2026-11-29",
     "lastVerifiedAt": "2026-11-29T15:03:35.147Z"
+  },
+  {
+    "id": "openrouter/~moonshotai/kimi-pro-latest",
+    "providerId": "openrouter",
+    "name": "MoonshotAI: Kimi Pro Latest",
+    "modelId": "~moonshotai/kimi-pro-latest",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 943718,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-11-30",
+    "lastVerifiedAt": "2026-11-30T18:22:51.069Z"
+  },
+  {
+    "id": "openrouter/stepfun/step-5",
+    "providerId": "openrouter",
+    "name": "StepFun: Step 5",
+    "modelId": "stepfun/step-5",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 64000,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-11-30",
+    "lastVerifiedAt": "2026-11-30T18:22:51.069Z"
+  },
+  {
+    "id": "openrouter/inclusionai/ling-3.2-air",
+    "providerId": "openrouter",
+    "name": "inclusionAI: Ling 3.2 Air",
+    "modelId": "inclusionai/ling-3.2-air",
+    "contextWindow": 262144,
+    "maxOutputTokens": 32768,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 99,
+    "releasedAt": "2026-11-30",
+    "lastVerifiedAt": "2026-11-30T18:22:51.069Z"
   }
 ]
