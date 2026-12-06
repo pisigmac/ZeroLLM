@@ -14910,7 +14910,7 @@
     "name": "OpenAI: gpt-oss-20b",
     "modelId": "openai/gpt-oss-20b",
     "contextWindow": 131072,
-    "maxOutputTokens": 65536,
+    "maxOutputTokens": 117964,
     "modalities": [
       "text",
       "code"
@@ -16272,7 +16272,7 @@
     "name": "DeepSeek: DeepSeek V3",
     "modelId": "deepseek/deepseek-chat",
     "contextWindow": 163840,
-    "maxOutputTokens": 16000,
+    "maxOutputTokens": 16384,
     "modalities": [
       "text",
       "code"
@@ -18210,7 +18210,7 @@
     "name": "DeepSeek: DeepSeek V4 Flash 0731",
     "modelId": "deepseek/deepseek-v4-flash-0731",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 384000,
     "modalities": [
       "text",
       "code"
@@ -25230,5 +25230,24 @@
     "score": 96,
     "releasedAt": "2026-12-05",
     "lastVerifiedAt": "2026-12-05T15:12:58.932Z"
+  },
+  {
+    "id": "nvidia/perplexity-ai/pplx-decider-v1.3",
+    "providerId": "nvidia",
+    "name": "Pplx Decider V1.3",
+    "modelId": "perplexity-ai/pplx-decider-v1.3",
+    "contextWindow": 128000,
+    "maxOutputTokens": 4096,
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 96,
+    "releasedAt": "2026-12-06",
+    "lastVerifiedAt": "2026-12-06T15:15:18.180Z"
   }
 ]
