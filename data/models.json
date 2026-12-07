@@ -15943,7 +15943,7 @@
     "name": "Google: Gemma 3 27B",
     "modelId": "google/gemma-3-27b-it",
     "contextWindow": 131072,
-    "maxOutputTokens": 117964,
+    "maxOutputTokens": 16384,
     "modalities": [
       "text",
       "code",
@@ -19942,7 +19942,7 @@
     "name": "Z.ai: GLM 5.3 Flash",
     "modelId": "z-ai/glm-5.3-flash",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 131072,
     "modalities": [
       "text",
       "code",
@@ -20020,7 +20020,7 @@
     "name": "Tencent: Hy4 preview",
     "modelId": "tencent/hy4-preview",
     "contextWindow": 1048576,
-    "maxOutputTokens": 64000,
+    "maxOutputTokens": 262144,
     "modalities": [
       "text",
       "code"
@@ -24723,8 +24723,8 @@
     "providerId": "openrouter",
     "name": "inclusionAI: Ling 3.2 Flash",
     "modelId": "inclusionai/ling-3.2-flash",
-    "contextWindow": 1048576,
-    "maxOutputTokens": 262144,
+    "contextWindow": 262144,
+    "maxOutputTokens": 235929,
     "modalities": [
       "text",
       "code",
@@ -24734,7 +24734,7 @@
     "verified": true,
     "freeTier": true,
     "noCreditCard": true,
-    "score": 100,
+    "score": 99,
     "releasedAt": "2026-11-27",
     "lastVerifiedAt": "2026-11-27T16:09:09.420Z"
   },
@@ -25249,5 +25249,24 @@
     "score": 96,
     "releasedAt": "2026-12-06",
     "lastVerifiedAt": "2026-12-06T15:15:18.180Z"
+  },
+  {
+    "id": "openrouter/baidu/ernie-5.5-flash-preview",
+    "providerId": "openrouter",
+    "name": "Baidu: ERNIE-5.5-Flash-Preview",
+    "modelId": "baidu/ernie-5.5-flash-preview",
+    "contextWindow": 1024000,
+    "maxOutputTokens": 921600,
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-07",
+    "lastVerifiedAt": "2026-12-07T18:27:56.370Z"
   }
 ]
