@@ -15255,7 +15255,7 @@
     "providerId": "openrouter",
     "name": "Mistral: Mistral Small 3.2 24B",
     "modelId": "mistralai/mistral-small-3.2-24b-instruct",
-    "contextWindow": 256000,
+    "contextWindow": 131072,
     "maxOutputTokens": 16384,
     "modalities": [
       "text",
@@ -15846,7 +15846,7 @@
     "name": "Google: Gemma 3 4B",
     "modelId": "google/gemma-3-4b-it",
     "contextWindow": 131072,
-    "maxOutputTokens": 16384,
+    "maxOutputTokens": 117964,
     "modalities": [
       "text",
       "code",
@@ -18210,7 +18210,7 @@
     "name": "DeepSeek: DeepSeek V4 Flash 0731",
     "modelId": "deepseek/deepseek-v4-flash-0731",
     "contextWindow": 1048576,
-    "maxOutputTokens": 384000,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code"
@@ -19192,7 +19192,7 @@
     "providerId": "openrouter",
     "name": "NVIDIA: Nemotron 3.5 Lightning",
     "modelId": "nvidia/nemotron-3.5-lightning",
-    "contextWindow": 262144,
+    "contextWindow": 1048576,
     "maxOutputTokens": 32768,
     "modalities": [
       "text",
@@ -19202,7 +19202,7 @@
     "verified": true,
     "freeTier": true,
     "noCreditCard": true,
-    "score": 96,
+    "score": 100,
     "releasedAt": "2026-08-12",
     "lastVerifiedAt": "2026-08-12T07:21:12.103Z"
   },
@@ -23932,7 +23932,7 @@
     "name": "Meta: Muse Ember",
     "modelId": "meta/muse-ember",
     "contextWindow": 1048576,
-    "maxOutputTokens": 524288,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -25268,5 +25268,263 @@
     "score": 100,
     "releasedAt": "2026-12-07",
     "lastVerifiedAt": "2026-12-07T18:27:56.370Z"
+  },
+  {
+    "id": "openrouter/google/gemini-nano-banana-3",
+    "providerId": "openrouter",
+    "name": "Google: Nano Banana 3",
+    "modelId": "google/gemini-nano-banana-3",
+    "contextWindow": 131072,
+    "maxOutputTokens": 65536,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 99,
+    "releasedAt": "2026-12-08",
+    "lastVerifiedAt": "2026-12-08T17:40:04.026Z"
+  },
+  {
+    "id": "openrouter/meta/muse-ember-1.1:free",
+    "providerId": "openrouter",
+    "name": "Meta: Muse Ember 1.1 (free)",
+    "modelId": "meta/muse-ember-1.1:free",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 943718,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-08",
+    "lastVerifiedAt": "2026-12-08T17:40:04.026Z"
+  },
+  {
+    "id": "openrouter/qwen/qwen4-35b-a3b:tee",
+    "providerId": "openrouter",
+    "name": "Qwen: Qwen4 35B A3B (TEE)",
+    "modelId": "qwen/qwen4-35b-a3b:tee",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-08",
+    "lastVerifiedAt": "2026-12-08T17:40:04.026Z"
+  },
+  {
+    "id": "openrouter/amazon/ergo-1.0:tee",
+    "providerId": "openrouter",
+    "name": "Amazon Ergo (TEE)",
+    "modelId": "amazon/ergo-1.0:tee",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 131072,
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-08",
+    "lastVerifiedAt": "2026-12-08T17:40:04.026Z"
+  },
+  {
+    "id": "openrouter/thinkingmachines/inkling-2-mini:tee",
+    "providerId": "openrouter",
+    "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+    "modelId": "thinkingmachines/inkling-2-mini:tee",
+    "contextWindow": 262144,
+    "maxOutputTokens": 65536,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 99,
+    "releasedAt": "2026-12-08",
+    "lastVerifiedAt": "2026-12-08T17:40:04.026Z"
+  },
+  {
+    "id": "openrouter/google/gemini-nano-banana-2.1:batch",
+    "providerId": "openrouter",
+    "name": "Google: Nano Banana 2.1 (batch)",
+    "modelId": "google/gemini-nano-banana-2.1:batch",
+    "contextWindow": 65536,
+    "maxOutputTokens": 58982,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 94,
+    "releasedAt": "2026-12-08",
+    "lastVerifiedAt": "2026-12-08T17:40:04.028Z"
+  },
+  {
+    "id": "openrouter/qwen/qwen3.8-27b:tee",
+    "providerId": "openrouter",
+    "name": "Qwen: Qwen3.8 27B (TEE)",
+    "modelId": "qwen/qwen3.8-27b:tee",
+    "contextWindow": 262144,
+    "maxOutputTokens": 65536,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 99,
+    "releasedAt": "2026-12-08",
+    "lastVerifiedAt": "2026-12-08T17:40:04.028Z"
+  },
+  {
+    "id": "openrouter/google/gemini-3.1-flash-lite-image:batch",
+    "providerId": "openrouter",
+    "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)",
+    "modelId": "google/gemini-3.1-flash-lite-image:batch",
+    "contextWindow": 65536,
+    "maxOutputTokens": 58982,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 94,
+    "releasedAt": "2026-12-08",
+    "lastVerifiedAt": "2026-12-08T17:40:04.029Z"
+  },
+  {
+    "id": "openrouter/qwen/qwen3.6-27b:tee",
+    "providerId": "openrouter",
+    "name": "Qwen: Qwen3.6 27B (TEE)",
+    "modelId": "qwen/qwen3.6-27b:tee",
+    "contextWindow": 262144,
+    "maxOutputTokens": 65536,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 99,
+    "releasedAt": "2026-12-08",
+    "lastVerifiedAt": "2026-12-08T17:40:04.029Z"
+  },
+  {
+    "id": "openrouter/z-ai/glm-5.1:tee",
+    "providerId": "openrouter",
+    "name": "Z.ai: GLM 5.1 (TEE)",
+    "modelId": "z-ai/glm-5.1:tee",
+    "contextWindow": 202752,
+    "maxOutputTokens": 65535,
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 96,
+    "releasedAt": "2026-12-08",
+    "lastVerifiedAt": "2026-12-08T17:40:04.029Z"
+  },
+  {
+    "id": "openrouter/google/gemma-4-26b-a4b-it:tee",
+    "providerId": "openrouter",
+    "name": "Google: Gemma 4 26B A4B  (TEE)",
+    "modelId": "google/gemma-4-26b-a4b-it:tee",
+    "contextWindow": 262144,
+    "maxOutputTokens": 65536,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 99,
+    "releasedAt": "2026-12-08",
+    "lastVerifiedAt": "2026-12-08T17:40:04.029Z"
+  },
+  {
+    "id": "openrouter/google/gemma-4-31b-it:tee",
+    "providerId": "openrouter",
+    "name": "Google: Gemma 4 31B (TEE)",
+    "modelId": "google/gemma-4-31b-it:tee",
+    "contextWindow": 131072,
+    "maxOutputTokens": 65536,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 99,
+    "releasedAt": "2026-12-08",
+    "lastVerifiedAt": "2026-12-08T17:40:04.029Z"
+  },
+  {
+    "id": "openrouter/qwen/qwen3.5-27b:tee",
+    "providerId": "openrouter",
+    "name": "Qwen: Qwen3.5-27B (TEE)",
+    "modelId": "qwen/qwen3.5-27b:tee",
+    "contextWindow": 262144,
+    "maxOutputTokens": 235929,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 99,
+    "releasedAt": "2026-12-08",
+    "lastVerifiedAt": "2026-12-08T17:40:04.030Z"
   }
 ]
