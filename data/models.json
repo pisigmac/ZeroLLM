@@ -15122,7 +15122,7 @@
     "name": "Qwen: Qwen3 235B A22B Instruct 2507",
     "modelId": "qwen/qwen3-235b-a22b-2507",
     "contextWindow": 262144,
-    "maxOutputTokens": 117964,
+    "maxOutputTokens": 16384,
     "modalities": [
       "text",
       "code"
@@ -15846,7 +15846,7 @@
     "name": "Google: Gemma 3 4B",
     "modelId": "google/gemma-3-4b-it",
     "contextWindow": 131072,
-    "maxOutputTokens": 117964,
+    "maxOutputTokens": 16384,
     "modalities": [
       "text",
       "code",
@@ -18210,7 +18210,7 @@
     "name": "DeepSeek: DeepSeek V4 Flash 0731",
     "modelId": "deepseek/deepseek-v4-flash-0731",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 384000,
     "modalities": [
       "text",
       "code"
@@ -19942,7 +19942,7 @@
     "name": "Z.ai: GLM 5.3 Flash",
     "modelId": "z-ai/glm-5.3-flash",
     "contextWindow": 1048576,
-    "maxOutputTokens": 131072,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -20908,7 +20908,7 @@
     "name": "DeepSeek: DeepSeek V4.1 Flash",
     "modelId": "deepseek/deepseek-v4.1-flash",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 393216,
     "modalities": [
       "text",
       "code",
@@ -23188,7 +23188,7 @@
     "name": "MoonshotAI: Kimi K3.1 Pro",
     "modelId": "moonshotai/kimi-k3.1-pro",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 693000,
     "modalities": [
       "text",
       "code",
@@ -25295,7 +25295,7 @@
     "name": "Meta: Muse Ember 1.1 (free)",
     "modelId": "meta/muse-ember-1.1:free",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 524288,
     "modalities": [
       "text",
       "code",
@@ -25526,5 +25526,62 @@
     "score": 99,
     "releasedAt": "2026-12-08",
     "lastVerifiedAt": "2026-12-08T17:40:04.030Z"
+  },
+  {
+    "id": "nvidia/thinkingmachines/inkling-2-mini",
+    "providerId": "nvidia",
+    "name": "Inkling 2 Mini",
+    "modelId": "thinkingmachines/inkling-2-mini",
+    "contextWindow": 128000,
+    "maxOutputTokens": 4096,
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 96,
+    "releasedAt": "2026-12-09",
+    "lastVerifiedAt": "2026-12-09T19:58:07.752Z"
+  },
+  {
+    "id": "nvidia/perplexity-ai/pplx-decider-v1-3",
+    "providerId": "nvidia",
+    "name": "perplexity-ai/Pplx Decider V1 3",
+    "modelId": "perplexity-ai/pplx-decider-v1-3",
+    "contextWindow": 128000,
+    "maxOutputTokens": 4096,
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 96,
+    "releasedAt": "2026-12-09",
+    "lastVerifiedAt": "2026-12-09T19:58:07.752Z"
+  },
+  {
+    "id": "huggingface/kindlingai/glm-5.3-exlr8-k2-k3-k4",
+    "providerId": "huggingface",
+    "name": "kindlingai/glm-5.3-exlr8-k2-k3-k4",
+    "modelId": "kindlingai/glm-5.3-exlr8-k2-k3-k4",
+    "contextWindow": 32768,
+    "maxOutputTokens": 4096,
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 91,
+    "releasedAt": "2026-12-09",
+    "lastVerifiedAt": "2026-12-09T19:58:07.880Z"
   }
 ]
