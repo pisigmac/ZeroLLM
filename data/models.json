@@ -13134,7 +13134,7 @@
     "name": "Qwen: Qwen3.5 397B A17B",
     "modelId": "qwen/qwen3.5-397b-a17b",
     "contextWindow": 262144,
-    "maxOutputTokens": 235929,
+    "maxOutputTokens": 81920,
     "modalities": [
       "text",
       "code",
@@ -19193,7 +19193,7 @@
     "name": "NVIDIA: Nemotron 3.5 Lightning",
     "modelId": "nvidia/nemotron-3.5-lightning",
     "contextWindow": 1048576,
-    "maxOutputTokens": 32768,
+    "maxOutputTokens": 235929,
     "modalities": [
       "text",
       "code"
@@ -19525,7 +19525,7 @@
     "name": "Z.ai: GLM Latest",
     "modelId": "~z-ai/glm-latest",
     "contextWindow": 1048576,
-    "maxOutputTokens": 131072,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -19942,7 +19942,7 @@
     "name": "Z.ai: GLM 5.3 Flash",
     "modelId": "z-ai/glm-5.3-flash",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 131072,
     "modalities": [
       "text",
       "code",
@@ -22859,7 +22859,7 @@
     "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
     "modelId": "deepseek/deepseek-v4.1-flash-1017",
     "contextWindow": 1048576,
-    "maxOutputTokens": 384000,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -24723,7 +24723,7 @@
     "providerId": "openrouter",
     "name": "inclusionAI: Ling 3.2 Flash",
     "modelId": "inclusionai/ling-3.2-flash",
-    "contextWindow": 262144,
+    "contextWindow": 1048576,
     "maxOutputTokens": 235929,
     "modalities": [
       "text",
@@ -24734,7 +24734,7 @@
     "verified": true,
     "freeTier": true,
     "noCreditCard": true,
-    "score": 99,
+    "score": 100,
     "releasedAt": "2026-11-27",
     "lastVerifiedAt": "2026-11-27T16:09:09.420Z"
   },
@@ -25583,5 +25583,24 @@
     "score": 91,
     "releasedAt": "2026-12-09",
     "lastVerifiedAt": "2026-12-09T19:58:07.880Z"
+  },
+  {
+    "id": "huggingface/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+    "providerId": "huggingface",
+    "name": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+    "modelId": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+    "contextWindow": 32768,
+    "maxOutputTokens": 4096,
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 91,
+    "releasedAt": "2026-12-10",
+    "lastVerifiedAt": "2026-12-10T21:57:43.463Z"
   }
 ]
