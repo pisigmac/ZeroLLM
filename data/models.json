@@ -12149,7 +12149,7 @@
     "name": "Qwen: Qwen3.6 27B",
     "modelId": "qwen/qwen3.6-27b",
     "contextWindow": 262144,
-    "maxOutputTokens": 65536,
+    "maxOutputTokens": 81920,
     "modalities": [
       "text",
       "code",
@@ -18269,7 +18269,7 @@
     "name": "DeepSeek: DeepSeek V4 Flash Latest",
     "modelId": "~deepseek/deepseek-v4-flash-latest",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 384000,
     "modalities": [
       "text",
       "code"
@@ -19428,7 +19428,7 @@
     "name": "Qwen: Qwen3.8 27B",
     "modelId": "qwen/qwen3.8-27b",
     "contextWindow": 1024000,
-    "maxOutputTokens": 65536,
+    "maxOutputTokens": 131072,
     "modalities": [
       "text",
       "code",
@@ -19942,7 +19942,7 @@
     "name": "Z.ai: GLM 5.3 Flash",
     "modelId": "z-ai/glm-5.3-flash",
     "contextWindow": 1048576,
-    "maxOutputTokens": 131072,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -20451,7 +20451,7 @@
     "name": "Z.ai: GLM Flash Latest",
     "modelId": "~z-ai/glm-flash-latest",
     "contextWindow": 1048576,
-    "maxOutputTokens": 131072,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -20908,7 +20908,7 @@
     "name": "DeepSeek: DeepSeek V4.1 Flash",
     "modelId": "deepseek/deepseek-v4.1-flash",
     "contextWindow": 1048576,
-    "maxOutputTokens": 393216,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -21202,7 +21202,7 @@
     "name": "DeepSeek: DeepSeek Flash Latest",
     "modelId": "~deepseek/deepseek-flash-latest",
     "contextWindow": 1048576,
-    "maxOutputTokens": 384000,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -22859,7 +22859,7 @@
     "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
     "modelId": "deepseek/deepseek-v4.1-flash-1017",
     "contextWindow": 1048576,
-    "maxOutputTokens": 393216,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -24548,7 +24548,7 @@
     "name": "Thinking Machines: Inkling 2 Mini",
     "modelId": "thinkingmachines/inkling-2-mini",
     "contextWindow": 1048576,
-    "maxOutputTokens": 65536,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -24901,7 +24901,7 @@
     "name": "Google: Gemini Neon Latest",
     "modelId": "~google/gemini-neon-latest",
     "contextWindow": 1048576,
-    "maxOutputTokens": 65536,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -25680,5 +25680,63 @@
     "score": 91,
     "releasedAt": "2026-12-13",
     "lastVerifiedAt": "2026-12-13T20:55:01.956Z"
+  },
+  {
+    "id": "openrouter/deepseek/deepseek-v4.1-flash-1214",
+    "providerId": "openrouter",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "modelId": "deepseek/deepseek-v4.1-flash-1214",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 943718,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-15",
+    "lastVerifiedAt": "2026-12-15T00:33:43.493Z"
+  },
+  {
+    "id": "openrouter/~z-ai/glm-latest:free",
+    "providerId": "openrouter",
+    "name": "Z.ai: GLM Latest (free)",
+    "modelId": "~z-ai/glm-latest:free",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 943718,
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-15",
+    "lastVerifiedAt": "2026-12-15T00:33:43.496Z"
+  },
+  {
+    "id": "openrouter/z-ai/glm-5.3:free",
+    "providerId": "openrouter",
+    "name": "Z.ai: GLM 5.3 (free)",
+    "modelId": "z-ai/glm-5.3:free",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 943718,
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-15",
+    "lastVerifiedAt": "2026-12-15T00:33:43.496Z"
   }
 ]
