@@ -12935,7 +12935,7 @@
     "name": "Qwen: Qwen3.5-35B-A3B",
     "modelId": "qwen/qwen3.5-35b-a3b",
     "contextWindow": 262144,
-    "maxOutputTokens": 235929,
+    "maxOutputTokens": 131072,
     "modalities": [
       "text",
       "code",
@@ -14465,7 +14465,7 @@
     "name": "Qwen: Qwen3 VL 235B A22B Instruct",
     "modelId": "qwen/qwen3-vl-235b-a22b-instruct",
     "contextWindow": 262144,
-    "maxOutputTokens": 16384,
+    "maxOutputTokens": 32768,
     "modalities": [
       "text",
       "code",
@@ -14600,7 +14600,7 @@
     "name": "Qwen: Qwen3 Next 80B A3B Instruct",
     "modelId": "qwen/qwen3-next-80b-a3b-instruct",
     "contextWindow": 262144,
-    "maxOutputTokens": 16384,
+    "maxOutputTokens": 235929,
     "modalities": [
       "text",
       "code"
@@ -25893,5 +25893,44 @@
     "score": 91,
     "releasedAt": "2026-12-16",
     "lastVerifiedAt": "2026-12-16T01:54:37.561Z"
+  },
+  {
+    "id": "openrouter/meta/muse-ember-1.1",
+    "providerId": "openrouter",
+    "name": "Meta: Muse Ember 1.1",
+    "modelId": "meta/muse-ember-1.1",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 943718,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-16",
+    "lastVerifiedAt": "2026-12-16T16:42:04.814Z"
+  },
+  {
+    "id": "nvidia/microsoft/trellis.2",
+    "providerId": "nvidia",
+    "name": "microsoft/Trellis.2",
+    "modelId": "microsoft/trellis.2",
+    "contextWindow": 128000,
+    "maxOutputTokens": 4096,
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 96,
+    "releasedAt": "2026-12-16",
+    "lastVerifiedAt": "2026-12-16T16:42:05.629Z"
   }
 ]
