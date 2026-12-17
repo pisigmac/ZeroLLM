@@ -11575,7 +11575,7 @@
     "name": "NVIDIA: Nemotron 3 Ultra",
     "modelId": "nvidia/nemotron-3-ultra-550b-a55b",
     "contextWindow": 262144,
-    "maxOutputTokens": 16384,
+    "maxOutputTokens": 235929,
     "modalities": [
       "text",
       "code"
@@ -13134,7 +13134,7 @@
     "name": "Qwen: Qwen3.5 397B A17B",
     "modelId": "qwen/qwen3.5-397b-a17b",
     "contextWindow": 262144,
-    "maxOutputTokens": 64000,
+    "maxOutputTokens": 81920,
     "modalities": [
       "text",
       "code",
@@ -13797,7 +13797,7 @@
     "name": "DeepSeek: DeepSeek V3.2",
     "modelId": "deepseek/deepseek-v3.2",
     "contextWindow": 163840,
-    "maxOutputTokens": 65536,
+    "maxOutputTokens": 147456,
     "modalities": [
       "text",
       "code"
@@ -22918,7 +22918,7 @@
     "name": "Reflection: Beam 1.0 501B A23B",
     "modelId": "reflection/beam-1.0-501b-a23b",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 131072,
     "modalities": [
       "text",
       "code"
@@ -25823,7 +25823,7 @@
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
     "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 384000,
     "modalities": [
       "text",
       "code",
