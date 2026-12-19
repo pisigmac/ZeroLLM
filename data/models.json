@@ -11003,7 +11003,7 @@
     "name": "Auto Router (Beta)",
     "modelId": "openrouter/auto-beta",
     "contextWindow": 2000000,
-    "maxOutputTokens": 128000,
+    "maxOutputTokens": 65536,
     "modalities": [
       "text",
       "code",
@@ -12010,7 +12010,7 @@
     "name": "Google: Gemini Flash Latest",
     "modelId": "~google/gemini-flash-latest",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 65536,
     "modalities": [
       "text",
       "code",
@@ -12442,7 +12442,7 @@
     "name": "Z.ai: GLM 5.1",
     "modelId": "z-ai/glm-5.1",
     "contextWindow": 204800,
-    "maxOutputTokens": 131072,
+    "maxOutputTokens": 65535,
     "modalities": [
       "text",
       "code"
@@ -13173,7 +13173,7 @@
     "name": "Z.ai: GLM 5",
     "modelId": "z-ai/glm-5",
     "contextWindow": 204800,
-    "maxOutputTokens": 131072,
+    "maxOutputTokens": 128000,
     "modalities": [
       "text",
       "code"
@@ -16272,7 +16272,7 @@
     "name": "DeepSeek: DeepSeek V3",
     "modelId": "deepseek/deepseek-chat",
     "contextWindow": 163840,
-    "maxOutputTokens": 16384,
+    "maxOutputTokens": 16000,
     "modalities": [
       "text",
       "code"
@@ -17023,7 +17023,7 @@
     "name": "Auto Router",
     "modelId": "openrouter/auto",
     "contextWindow": 2000000,
-    "maxOutputTokens": 128000,
+    "maxOutputTokens": 65536,
     "modalities": [
       "text",
       "code",
@@ -19116,7 +19116,7 @@
     "name": "Meta: Muse Glimmer 30B",
     "modelId": "meta/muse-glimmer-30b",
     "contextWindow": 131072,
-    "maxOutputTokens": 117964,
+    "maxOutputTokens": 16384,
     "modalities": [
       "text",
       "code",
@@ -19192,8 +19192,8 @@
     "providerId": "openrouter",
     "name": "NVIDIA: Nemotron 3.5 Lightning",
     "modelId": "nvidia/nemotron-3.5-lightning",
-    "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "contextWindow": 262144,
+    "maxOutputTokens": 65536,
     "modalities": [
       "text",
       "code"
@@ -19202,7 +19202,7 @@
     "verified": true,
     "freeTier": true,
     "noCreditCard": true,
-    "score": 100,
+    "score": 96,
     "releasedAt": "2026-08-12",
     "lastVerifiedAt": "2026-08-12T07:21:12.103Z"
   },
@@ -19428,7 +19428,7 @@
     "name": "Qwen: Qwen3.8 27B",
     "modelId": "qwen/qwen3.8-27b",
     "contextWindow": 1024000,
-    "maxOutputTokens": 65536,
+    "maxOutputTokens": 235929,
     "modalities": [
       "text",
       "code",
@@ -22050,7 +22050,7 @@
     "name": "TypeSafe: Jev Router",
     "modelId": "typesafe/jev-router",
     "contextWindow": 1000000,
-    "maxOutputTokens": 128000,
+    "maxOutputTokens": 65536,
     "modalities": [
       "text",
       "code",
@@ -23618,7 +23618,7 @@
     "name": "Auto Code",
     "modelId": "openrouter/auto-code",
     "contextWindow": 2000000,
-    "maxOutputTokens": 128000,
+    "maxOutputTokens": 65536,
     "modalities": [
       "text",
       "code",
@@ -24783,7 +24783,7 @@
     "name": "StepFun: Step 5",
     "modelId": "stepfun/step-5",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 64000,
     "modalities": [
       "text",
       "code",
@@ -24999,7 +24999,7 @@
     "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
     "modelId": "~deepseek/deepseek-flash-latest:tee",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 393216,
     "modalities": [
       "text",
       "code",
@@ -25315,7 +25315,7 @@
     "name": "Qwen: Qwen4 35B A3B (TEE)",
     "modelId": "qwen/qwen4-35b-a3b:tee",
     "contextWindow": 1048576,
-    "maxOutputTokens": 65536,
+    "maxOutputTokens": 235929,
     "modalities": [
       "text",
       "code",
@@ -25473,7 +25473,7 @@
     "name": "Google: Gemma 4 26B A4B  (TEE)",
     "modelId": "google/gemma-4-26b-a4b-it:tee",
     "contextWindow": 262144,
-    "maxOutputTokens": 65536,
+    "maxOutputTokens": 235929,
     "modalities": [
       "text",
       "code",
@@ -25492,8 +25492,8 @@
     "providerId": "openrouter",
     "name": "Google: Gemma 4 31B (TEE)",
     "modelId": "google/gemma-4-31b-it:tee",
-    "contextWindow": 131072,
-    "maxOutputTokens": 65536,
+    "contextWindow": 262144,
+    "maxOutputTokens": 235929,
     "modalities": [
       "text",
       "code",
@@ -25979,7 +25979,7 @@
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
     "modelId": "deepseek/deepseek-v4.1-flash-1214:tee",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 393216,
     "modalities": [
       "text",
       "code",
@@ -25992,5 +25992,241 @@
     "score": 100,
     "releasedAt": "2026-12-18",
     "lastVerifiedAt": "2026-12-18T11:58:52.638Z"
+  },
+  {
+    "id": "openrouter/prime-intellect/intellect-4",
+    "providerId": "openrouter",
+    "name": "Prime Intellect: INTELLECT-4",
+    "modelId": "prime-intellect/intellect-4",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 131072,
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-19",
+    "lastVerifiedAt": "2026-12-19T11:29:45.213Z"
+  },
+  {
+    "id": "openrouter/prime-intellect/intellect-4:free",
+    "providerId": "openrouter",
+    "name": "Prime Intellect: INTELLECT-4 (free)",
+    "modelId": "prime-intellect/intellect-4:free",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 131072,
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-19",
+    "lastVerifiedAt": "2026-12-19T11:29:45.213Z"
+  },
+  {
+    "id": "openrouter/meta/muse-glimmer-1.5",
+    "providerId": "openrouter",
+    "name": "Meta: Muse Glimmer 1.5",
+    "modelId": "meta/muse-glimmer-1.5",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 943718,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-19",
+    "lastVerifiedAt": "2026-12-19T11:29:45.213Z"
+  },
+  {
+    "id": "openrouter/~google/gemini-helium-latest",
+    "providerId": "openrouter",
+    "name": "Google: Gemini Helium Latest",
+    "modelId": "~google/gemini-helium-latest",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-19",
+    "lastVerifiedAt": "2026-12-19T11:29:45.213Z"
+  },
+  {
+    "id": "openrouter/google/gemini-helium",
+    "providerId": "openrouter",
+    "name": "Google: Gemini Helium",
+    "modelId": "google/gemini-helium",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-19",
+    "lastVerifiedAt": "2026-12-19T11:29:45.213Z"
+  },
+  {
+    "id": "openrouter/google/gemini-helium:batch",
+    "providerId": "openrouter",
+    "name": "Google: Gemini Helium (batch)",
+    "modelId": "google/gemini-helium:batch",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-19",
+    "lastVerifiedAt": "2026-12-19T11:29:45.213Z"
+  },
+  {
+    "id": "openrouter/nex-agi/nex-ic",
+    "providerId": "openrouter",
+    "name": "Nex AGI: Nex-IC",
+    "modelId": "nex-agi/nex-ic",
+    "contextWindow": 262144,
+    "maxOutputTokens": 235929,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 99,
+    "releasedAt": "2026-12-19",
+    "lastVerifiedAt": "2026-12-19T11:29:45.213Z"
+  },
+  {
+    "id": "openrouter/qwen/qwen4-35b-a3b:batch",
+    "providerId": "openrouter",
+    "name": "Qwen: Qwen4 35B A3B (batch)",
+    "modelId": "qwen/qwen4-35b-a3b:batch",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 131072,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-19",
+    "lastVerifiedAt": "2026-12-19T11:29:45.214Z"
+  },
+  {
+    "id": "openrouter/amazon/ergo-1.0:batch",
+    "providerId": "openrouter",
+    "name": "Amazon Ergo (batch)",
+    "modelId": "amazon/ergo-1.0:batch",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 131072,
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-19",
+    "lastVerifiedAt": "2026-12-19T11:29:45.214Z"
+  },
+  {
+    "id": "openrouter/moonshotai/kimi-k3:tee",
+    "providerId": "openrouter",
+    "name": "MoonshotAI: Kimi K3 (TEE)",
+    "modelId": "moonshotai/kimi-k3:tee",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65535,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-19",
+    "lastVerifiedAt": "2026-12-19T11:29:45.217Z"
+  },
+  {
+    "id": "openrouter/~moonshotai/kimi-latest:tee",
+    "providerId": "openrouter",
+    "name": "MoonshotAI: Kimi Latest (TEE)",
+    "modelId": "~moonshotai/kimi-latest:tee",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65535,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-19",
+    "lastVerifiedAt": "2026-12-19T11:29:45.218Z"
+  },
+  {
+    "id": "huggingface/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+    "providerId": "huggingface",
+    "name": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+    "modelId": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+    "contextWindow": 32768,
+    "maxOutputTokens": 4096,
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 91,
+    "releasedAt": "2026-12-19",
+    "lastVerifiedAt": "2026-12-19T11:29:45.813Z"
   }
 ]
