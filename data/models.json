@@ -15943,7 +15943,7 @@
     "name": "Google: Gemma 3 27B",
     "modelId": "google/gemma-3-27b-it",
     "contextWindow": 131072,
-    "maxOutputTokens": 16384,
+    "maxOutputTokens": 117964,
     "modalities": [
       "text",
       "code",
@@ -21202,7 +21202,7 @@
     "name": "DeepSeek: DeepSeek Flash Latest",
     "modelId": "~deepseek/deepseek-flash-latest",
     "contextWindow": 1048576,
-    "maxOutputTokens": 393216,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -22859,7 +22859,7 @@
     "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
     "modelId": "deepseek/deepseek-v4.1-flash-1017",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 393216,
     "modalities": [
       "text",
       "code",
@@ -25687,7 +25687,7 @@
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
     "modelId": "deepseek/deepseek-v4.1-flash-1214",
     "contextWindow": 1048576,
-    "maxOutputTokens": 393216,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -26228,5 +26228,24 @@
     "score": 91,
     "releasedAt": "2026-12-19",
     "lastVerifiedAt": "2026-12-19T11:29:45.813Z"
+  },
+  {
+    "id": "nvidia/nvidia/nemoretriever-ocr-v1",
+    "providerId": "nvidia",
+    "name": "nvidia/Nemoretriever Ocr V1",
+    "modelId": "nvidia/nemoretriever-ocr-v1",
+    "contextWindow": 128000,
+    "maxOutputTokens": 4096,
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 96,
+    "releasedAt": "2026-12-20",
+    "lastVerifiedAt": "2026-12-20T11:39:04.988Z"
   }
 ]
