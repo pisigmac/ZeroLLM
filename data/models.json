@@ -11417,7 +11417,7 @@
     "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image)",
     "modelId": "google/gemini-3.1-flash-image",
     "contextWindow": 131072,
-    "maxOutputTokens": 32768,
+    "maxOutputTokens": 58982,
     "modalities": [
       "text",
       "code",
@@ -12442,7 +12442,7 @@
     "name": "Z.ai: GLM 5.1",
     "modelId": "z-ai/glm-5.1",
     "contextWindow": 204800,
-    "maxOutputTokens": 65535,
+    "maxOutputTokens": 128000,
     "modalities": [
       "text",
       "code"
@@ -15122,7 +15122,7 @@
     "name": "Qwen: Qwen3 235B A22B Instruct 2507",
     "modelId": "qwen/qwen3-235b-a22b-2507",
     "contextWindow": 262144,
-    "maxOutputTokens": 16384,
+    "maxOutputTokens": 235929,
     "modalities": [
       "text",
       "code"
@@ -15943,7 +15943,7 @@
     "name": "Google: Gemma 3 27B",
     "modelId": "google/gemma-3-27b-it",
     "contextWindow": 131072,
-    "maxOutputTokens": 117964,
+    "maxOutputTokens": 16384,
     "modalities": [
       "text",
       "code",
@@ -19193,7 +19193,7 @@
     "name": "NVIDIA: Nemotron 3.5 Lightning",
     "modelId": "nvidia/nemotron-3.5-lightning",
     "contextWindow": 262144,
-    "maxOutputTokens": 65536,
+    "maxOutputTokens": 235929,
     "modalities": [
       "text",
       "code"
@@ -23188,7 +23188,7 @@
     "name": "MoonshotAI: Kimi K3.1 Pro",
     "modelId": "moonshotai/kimi-k3.1-pro",
     "contextWindow": 1048576,
-    "maxOutputTokens": 693000,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -24763,7 +24763,7 @@
     "name": "MoonshotAI: Kimi Pro Latest",
     "modelId": "~moonshotai/kimi-pro-latest",
     "contextWindow": 1048576,
-    "maxOutputTokens": 693000,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -25823,7 +25823,7 @@
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
     "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
     "contextWindow": 1048576,
-    "maxOutputTokens": 384000,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -26247,5 +26247,63 @@
     "score": 96,
     "releasedAt": "2026-12-20",
     "lastVerifiedAt": "2026-12-20T11:39:04.988Z"
+  },
+  {
+    "id": "openrouter/thinkingmachines/inkling-2-small:tee",
+    "providerId": "openrouter",
+    "name": "Thinking Machines: Inkling 2 Small (TEE)",
+    "modelId": "thinkingmachines/inkling-2-small:tee",
+    "contextWindow": 524288,
+    "maxOutputTokens": 471859,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 99,
+    "releasedAt": "2026-12-21",
+    "lastVerifiedAt": "2026-12-21T14:14:57.488Z"
+  },
+  {
+    "id": "openrouter/~z-ai/glm-latest:tee",
+    "providerId": "openrouter",
+    "name": "Z.ai: GLM Latest (TEE)",
+    "modelId": "~z-ai/glm-latest:tee",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 943718,
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-21",
+    "lastVerifiedAt": "2026-12-21T14:14:57.490Z"
+  },
+  {
+    "id": "openrouter/z-ai/glm-5.3:tee",
+    "providerId": "openrouter",
+    "name": "Z.ai: GLM 5.3 (TEE)",
+    "modelId": "z-ai/glm-5.3:tee",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 943718,
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-21",
+    "lastVerifiedAt": "2026-12-21T14:14:57.490Z"
   }
 ]
