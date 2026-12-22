@@ -15846,7 +15846,7 @@
     "name": "Google: Gemma 3 4B",
     "modelId": "google/gemma-3-4b-it",
     "contextWindow": 131072,
-    "maxOutputTokens": 16384,
+    "maxOutputTokens": 117964,
     "modalities": [
       "text",
       "code",
@@ -25098,7 +25098,7 @@
     "name": "MiniMax: MiniMax M4",
     "modelId": "minimax/minimax-m4",
     "contextWindow": 1048576,
-    "maxOutputTokens": 524288,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -26305,5 +26305,167 @@
     "score": 100,
     "releasedAt": "2026-12-21",
     "lastVerifiedAt": "2026-12-21T14:14:57.490Z"
+  },
+  {
+    "id": "openrouter/openai/gpt-6.2-cyber",
+    "providerId": "openrouter",
+    "name": "OpenAI: GPT-6.2 Cyber",
+    "modelId": "openai/gpt-6.2-cyber",
+    "contextWindow": 1050000,
+    "maxOutputTokens": 128000,
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-22",
+    "lastVerifiedAt": "2026-12-22T13:29:44.416Z"
+  },
+  {
+    "id": "openrouter/anthropic/claude-opus-5.6",
+    "providerId": "openrouter",
+    "name": "Anthropic: Claude Opus 5.6",
+    "modelId": "anthropic/claude-opus-5.6",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-22",
+    "lastVerifiedAt": "2026-12-22T13:29:44.416Z"
+  },
+  {
+    "id": "openrouter/anthropic/claude-sonnet-5.6",
+    "providerId": "openrouter",
+    "name": "Anthropic: Claude Sonnet 5.6",
+    "modelId": "anthropic/claude-sonnet-5.6",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-22",
+    "lastVerifiedAt": "2026-12-22T13:29:44.416Z"
+  },
+  {
+    "id": "openrouter/subquadratic/subq-savant-1.5",
+    "providerId": "openrouter",
+    "name": "Subquadratic: SubQ Savant 1.5",
+    "modelId": "subquadratic/subq-savant-1.5",
+    "contextWindow": 4194304,
+    "maxOutputTokens": 32768,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-22",
+    "lastVerifiedAt": "2026-12-22T13:29:44.416Z"
+  },
+  {
+    "id": "openrouter/~moonshotai/kimi-pro-latest:tee",
+    "providerId": "openrouter",
+    "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+    "modelId": "~moonshotai/kimi-pro-latest:tee",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 943718,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-22",
+    "lastVerifiedAt": "2026-12-22T13:29:44.417Z"
+  },
+  {
+    "id": "openrouter/moonshotai/kimi-k3.1-pro:tee",
+    "providerId": "openrouter",
+    "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+    "modelId": "moonshotai/kimi-k3.1-pro:tee",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 943718,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-22",
+    "lastVerifiedAt": "2026-12-22T13:29:44.418Z"
+  },
+  {
+    "id": "anthropic/claude-opus-5.6",
+    "providerId": "anthropic",
+    "name": "Claude Opus 5.6",
+    "modelId": "claude-opus-5.6",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 16384,
+    "modalities": [
+      "text",
+      "code",
+      "image",
+      "pdf",
+      "reasoning"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": false,
+    "noCreditCard": false,
+    "score": 95,
+    "releasedAt": "2026-12-22",
+    "lastVerifiedAt": "2026-12-22T13:29:45.863Z"
+  },
+  {
+    "id": "anthropic/claude-sonnet-5.6",
+    "providerId": "anthropic",
+    "name": "Claude Sonnet 5.6",
+    "modelId": "claude-sonnet-5.6",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 16384,
+    "modalities": [
+      "text",
+      "code",
+      "image",
+      "pdf"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": false,
+    "noCreditCard": false,
+    "score": 92,
+    "releasedAt": "2026-12-22",
+    "lastVerifiedAt": "2026-12-22T13:29:45.863Z"
   }
 ]
