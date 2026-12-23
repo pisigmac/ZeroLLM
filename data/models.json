@@ -12935,7 +12935,7 @@
     "name": "Qwen: Qwen3.5-35B-A3B",
     "modelId": "qwen/qwen3.5-35b-a3b",
     "contextWindow": 262144,
-    "maxOutputTokens": 131072,
+    "maxOutputTokens": 235929,
     "modalities": [
       "text",
       "code",
@@ -14600,7 +14600,7 @@
     "name": "Qwen: Qwen3 Next 80B A3B Instruct",
     "modelId": "qwen/qwen3-next-80b-a3b-instruct",
     "contextWindow": 262144,
-    "maxOutputTokens": 235929,
+    "maxOutputTokens": 16384,
     "modalities": [
       "text",
       "code"
@@ -15846,7 +15846,7 @@
     "name": "Google: Gemma 3 4B",
     "modelId": "google/gemma-3-4b-it",
     "contextWindow": 131072,
-    "maxOutputTokens": 117964,
+    "maxOutputTokens": 16384,
     "modalities": [
       "text",
       "code",
@@ -21202,7 +21202,7 @@
     "name": "DeepSeek: DeepSeek Flash Latest",
     "modelId": "~deepseek/deepseek-flash-latest",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 4096,
     "modalities": [
       "text",
       "code",
@@ -23932,7 +23932,7 @@
     "name": "Meta: Muse Ember",
     "modelId": "meta/muse-ember",
     "contextWindow": 1048576,
-    "maxOutputTokens": 524288,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -25394,7 +25394,7 @@
     "name": "Qwen: Qwen3.8 27B (TEE)",
     "modelId": "qwen/qwen3.8-27b:tee",
     "contextWindow": 262144,
-    "maxOutputTokens": 65536,
+    "maxOutputTokens": 235929,
     "modalities": [
       "text",
       "code",
@@ -25687,7 +25687,7 @@
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
     "modelId": "deepseek/deepseek-v4.1-flash-1214",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 4096,
     "modalities": [
       "text",
       "code",
@@ -26467,5 +26467,65 @@
     "score": 92,
     "releasedAt": "2026-12-22",
     "lastVerifiedAt": "2026-12-22T13:29:45.863Z"
+  },
+  {
+    "id": "openrouter/anthropic/claude-opus-5.6:batch",
+    "providerId": "openrouter",
+    "name": "Anthropic: Claude Opus 5.6 (batch)",
+    "modelId": "anthropic/claude-opus-5.6:batch",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-23",
+    "lastVerifiedAt": "2026-12-23T13:06:34.388Z"
+  },
+  {
+    "id": "openrouter/anthropic/claude-sonnet-5.6:batch",
+    "providerId": "openrouter",
+    "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+    "modelId": "anthropic/claude-sonnet-5.6:batch",
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-23",
+    "lastVerifiedAt": "2026-12-23T13:06:34.388Z"
+  },
+  {
+    "id": "openrouter/google/gemini-nano-banana-3:batch",
+    "providerId": "openrouter",
+    "name": "Google: Nano Banana 3 (batch)",
+    "modelId": "google/gemini-nano-banana-3:batch",
+    "contextWindow": 131072,
+    "maxOutputTokens": 65536,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 99,
+    "releasedAt": "2026-12-23",
+    "lastVerifiedAt": "2026-12-23T13:06:34.389Z"
   }
 ]
