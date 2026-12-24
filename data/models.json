@@ -12935,7 +12935,7 @@
     "name": "Qwen: Qwen3.5-35B-A3B",
     "modelId": "qwen/qwen3.5-35b-a3b",
     "contextWindow": 262144,
-    "maxOutputTokens": 235929,
+    "maxOutputTokens": 81920,
     "modalities": [
       "text",
       "code",
@@ -16771,7 +16771,7 @@
     "name": "Meta: Llama 3.1 8B Instruct",
     "modelId": "meta-llama/llama-3.1-8b-instruct",
     "contextWindow": 131072,
-    "maxOutputTokens": 117964,
+    "maxOutputTokens": 16384,
     "modalities": [
       "text",
       "code"
@@ -21202,7 +21202,7 @@
     "name": "DeepSeek: DeepSeek Flash Latest",
     "modelId": "~deepseek/deepseek-flash-latest",
     "contextWindow": 1048576,
-    "maxOutputTokens": 4096,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -23932,7 +23932,7 @@
     "name": "Meta: Muse Ember",
     "modelId": "meta/muse-ember",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 524288,
     "modalities": [
       "text",
       "code",
@@ -24250,7 +24250,7 @@
     "name": "Tencent: Hy4 flash",
     "modelId": "tencent/hy4-flash",
     "contextWindow": 1048576,
-    "maxOutputTokens": 65536,
+    "maxOutputTokens": 471859,
     "modalities": [
       "text",
       "code",
@@ -24979,7 +24979,7 @@
     "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
     "modelId": "deepseek/deepseek-v4.1-flash-1017:tee",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 65536,
     "modalities": [
       "text",
       "code",
@@ -24999,7 +24999,7 @@
     "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
     "modelId": "~deepseek/deepseek-flash-latest:tee",
     "contextWindow": 1048576,
-    "maxOutputTokens": 393216,
+    "maxOutputTokens": 65536,
     "modalities": [
       "text",
       "code",
@@ -25687,7 +25687,7 @@
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
     "modelId": "deepseek/deepseek-v4.1-flash-1214",
     "contextWindow": 1048576,
-    "maxOutputTokens": 4096,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -25979,7 +25979,7 @@
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
     "modelId": "deepseek/deepseek-v4.1-flash-1214:tee",
     "contextWindow": 1048576,
-    "maxOutputTokens": 393216,
+    "maxOutputTokens": 65536,
     "modalities": [
       "text",
       "code",
@@ -26527,5 +26527,44 @@
     "score": 99,
     "releasedAt": "2026-12-23",
     "lastVerifiedAt": "2026-12-23T13:06:34.389Z"
+  },
+  {
+    "id": "openrouter/tencent/hy4.1-flash",
+    "providerId": "openrouter",
+    "name": "Tencent: Hy4.1 flash",
+    "modelId": "tencent/hy4.1-flash",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-24",
+    "lastVerifiedAt": "2026-12-24T13:15:16.204Z"
+  },
+  {
+    "id": "openrouter/scaledown/toolcall-fast",
+    "providerId": "openrouter",
+    "name": "ScaleDown: Toolcall Fast",
+    "modelId": "scaledown/toolcall-fast",
+    "contextWindow": 100000,
+    "maxOutputTokens": 90000,
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 91,
+    "releasedAt": "2026-12-24",
+    "lastVerifiedAt": "2026-12-24T13:15:16.208Z"
   }
 ]
