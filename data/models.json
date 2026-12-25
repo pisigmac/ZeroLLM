@@ -17554,7 +17554,7 @@
     "name": "Qwen: Qwen3.7 Flash",
     "modelId": "qwen/qwen3.7-flash",
     "contextWindow": 1000000,
-    "maxOutputTokens": 65536,
+    "maxOutputTokens": 131072,
     "modalities": [
       "text",
       "code",
@@ -21202,7 +21202,7 @@
     "name": "DeepSeek: DeepSeek Flash Latest",
     "modelId": "~deepseek/deepseek-flash-latest",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 262144,
     "modalities": [
       "text",
       "code",
@@ -25098,7 +25098,7 @@
     "name": "MiniMax: MiniMax M4",
     "modelId": "minimax/minimax-m4",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 524288,
     "modalities": [
       "text",
       "code",
@@ -25687,7 +25687,7 @@
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
     "modelId": "deepseek/deepseek-v4.1-flash-1214",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 262144,
     "modalities": [
       "text",
       "code",
