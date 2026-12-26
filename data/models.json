@@ -13134,7 +13134,7 @@
     "name": "Qwen: Qwen3.5 397B A17B",
     "modelId": "qwen/qwen3.5-397b-a17b",
     "contextWindow": 262144,
-    "maxOutputTokens": 81920,
+    "maxOutputTokens": 235929,
     "modalities": [
       "text",
       "code",
@@ -21202,7 +21202,7 @@
     "name": "DeepSeek: DeepSeek Flash Latest",
     "modelId": "~deepseek/deepseek-flash-latest",
     "contextWindow": 1048576,
-    "maxOutputTokens": 262144,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -22761,7 +22761,7 @@
     "name": "Meta: Muse Spark Open",
     "modelId": "meta/muse-spark-open",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 262144,
     "modalities": [
       "text",
       "code",
@@ -22859,7 +22859,7 @@
     "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
     "modelId": "deepseek/deepseek-v4.1-flash-1017",
     "contextWindow": 1048576,
-    "maxOutputTokens": 393216,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -25687,7 +25687,7 @@
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
     "modelId": "deepseek/deepseek-v4.1-flash-1214",
     "contextWindow": 1048576,
-    "maxOutputTokens": 262144,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -26566,5 +26566,45 @@
     "score": 91,
     "releasedAt": "2026-12-24",
     "lastVerifiedAt": "2026-12-24T13:15:16.208Z"
+  },
+  {
+    "id": "openrouter/moonshotai/kimi-k3.2-flash",
+    "providerId": "openrouter",
+    "name": "MoonshotAI: Kimi K3.2 Flash",
+    "modelId": "moonshotai/kimi-k3.2-flash",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 943718,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-26",
+    "lastVerifiedAt": "2026-12-26T12:26:50.681Z"
+  },
+  {
+    "id": "openrouter/tencent/hy4.1-flash:tee",
+    "providerId": "openrouter",
+    "name": "Tencent: Hy4.1 flash (TEE)",
+    "modelId": "tencent/hy4.1-flash:tee",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 65536,
+    "modalities": [
+      "text",
+      "code",
+      "image"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2026-12-26",
+    "lastVerifiedAt": "2026-12-26T12:26:50.682Z"
   }
 ]
