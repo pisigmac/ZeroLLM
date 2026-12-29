@@ -15122,7 +15122,7 @@
     "name": "Qwen: Qwen3 235B A22B Instruct 2507",
     "modelId": "qwen/qwen3-235b-a22b-2507",
     "contextWindow": 262144,
-    "maxOutputTokens": 235929,
+    "maxOutputTokens": 16384,
     "modalities": [
       "text",
       "code"
@@ -21202,7 +21202,7 @@
     "name": "DeepSeek: DeepSeek Flash Latest",
     "modelId": "~deepseek/deepseek-flash-latest",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 393216,
     "modalities": [
       "text",
       "code",
@@ -24190,7 +24190,7 @@
     "name": "Thinking Machines: Inkling 2 Small",
     "modelId": "thinkingmachines/inkling-2-small",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 40960,
     "modalities": [
       "text",
       "code",
@@ -24783,7 +24783,7 @@
     "name": "StepFun: Step 5",
     "modelId": "stepfun/step-5",
     "contextWindow": 1048576,
-    "maxOutputTokens": 64000,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -25687,7 +25687,7 @@
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
     "modelId": "deepseek/deepseek-v4.1-flash-1214",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 393216,
     "modalities": [
       "text",
       "code",
