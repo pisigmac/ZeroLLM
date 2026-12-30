@@ -14987,7 +14987,7 @@
     "name": "Qwen: Qwen3 30B A3B Instruct 2507",
     "modelId": "qwen/qwen3-30b-a3b-instruct-2507",
     "contextWindow": 262144,
-    "maxOutputTokens": 235929,
+    "maxOutputTokens": 65536,
     "modalities": [
       "text",
       "code"
@@ -24250,7 +24250,7 @@
     "name": "Tencent: Hy4 flash",
     "modelId": "tencent/hy4-flash",
     "contextWindow": 1048576,
-    "maxOutputTokens": 471859,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code",
@@ -25823,7 +25823,7 @@
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
     "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 384000,
     "modalities": [
       "text",
       "code",
