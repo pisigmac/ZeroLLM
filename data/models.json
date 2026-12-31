@@ -12209,7 +12209,7 @@
     "name": "DeepSeek: DeepSeek V4 Pro 0423",
     "modelId": "deepseek/deepseek-v4-pro",
     "contextWindow": 1048576,
-    "maxOutputTokens": 393216,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code"
@@ -15846,7 +15846,7 @@
     "name": "Google: Gemma 3 4B",
     "modelId": "google/gemma-3-4b-it",
     "contextWindow": 131072,
-    "maxOutputTokens": 16384,
+    "maxOutputTokens": 117964,
     "modalities": [
       "text",
       "code",
@@ -22918,7 +22918,7 @@
     "name": "Reflection: Beam 1.0 501B A23B",
     "modelId": "reflection/beam-1.0-501b-a23b",
     "contextWindow": 1048576,
-    "maxOutputTokens": 131072,
+    "maxOutputTokens": 943718,
     "modalities": [
       "text",
       "code"
@@ -26760,5 +26760,24 @@
     "score": 91,
     "releasedAt": "2026-12-28",
     "lastVerifiedAt": "2026-12-28T15:36:07.569Z"
+  },
+  {
+    "id": "huggingface/joshuaswarren/SelfForge-35B",
+    "providerId": "huggingface",
+    "name": "joshuaswarren/SelfForge-35B",
+    "modelId": "joshuaswarren/SelfForge-35B",
+    "contextWindow": 32768,
+    "maxOutputTokens": 4096,
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 91,
+    "releasedAt": "2026-12-31",
+    "lastVerifiedAt": "2026-12-31T13:54:14.986Z"
   }
 ]
