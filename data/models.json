@@ -12442,7 +12442,7 @@
     "name": "Z.ai: GLM 5.1",
     "modelId": "z-ai/glm-5.1",
     "contextWindow": 204800,
-    "maxOutputTokens": 65535,
+    "maxOutputTokens": 131072,
     "modalities": [
       "text",
       "code"
@@ -16771,7 +16771,7 @@
     "name": "Meta: Llama 3.1 8B Instruct",
     "modelId": "meta-llama/llama-3.1-8b-instruct",
     "contextWindow": 131072,
-    "maxOutputTokens": 16384,
+    "maxOutputTokens": 117964,
     "modalities": [
       "text",
       "code"
@@ -25900,7 +25900,7 @@
     "name": "Meta: Muse Ember 1.1",
     "modelId": "meta/muse-ember-1.1",
     "contextWindow": 1048576,
-    "maxOutputTokens": 943718,
+    "maxOutputTokens": 524288,
     "modalities": [
       "text",
       "code",
@@ -26819,5 +26819,24 @@
     "score": 91,
     "releasedAt": "2027-01-01",
     "lastVerifiedAt": "2027-01-01T14:30:20.115Z"
+  },
+  {
+    "id": "openrouter/river/river-1-base",
+    "providerId": "openrouter",
+    "name": "River: River-1 Base",
+    "modelId": "river/river-1-base",
+    "contextWindow": 1048576,
+    "maxOutputTokens": 131072,
+    "modalities": [
+      "text",
+      "code"
+    ],
+    "status": "online",
+    "verified": true,
+    "freeTier": true,
+    "noCreditCard": true,
+    "score": 100,
+    "releasedAt": "2027-01-02",
+    "lastVerifiedAt": "2027-01-02T13:01:15.899Z"
   }
 ]
